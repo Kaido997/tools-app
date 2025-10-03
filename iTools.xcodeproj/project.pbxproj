@@ -30,7 +30,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		C5F84D9C2E7E483D0052211A /* iTools */ = {
+		C57275832E7F0B7100459F7F /* iTools */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = iTools;
 			sourceTree = "<group>";
@@ -75,7 +75,7 @@
 		C5F84D912E7E483D0052211A = {
 			isa = PBXGroup;
 			children = (
-				C5F84D9C2E7E483D0052211A /* iTools */,
+				C57275832E7F0B7100459F7F /* iTools */,
 				C5F84DAA2E7E483F0052211A /* iToolsTests */,
 				C5F84DB42E7E483F0052211A /* iToolsUITests */,
 				C5F84D9B2E7E483D0052211A /* Products */,
@@ -108,7 +108,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				C5F84D9C2E7E483D0052211A /* iTools */,
+				C57275832E7F0B7100459F7F /* iTools */,
 			);
 			name = iTools;
 			packageProductDependencies = (
@@ -175,6 +175,7 @@
 				TargetAttributes = {
 					C5F84D992E7E483D0052211A = {
 						CreatedOnToolsVersion = 26.0;
+						LastSwiftMigration = 2600;
 					};
 					C5F84DA62E7E483F0052211A = {
 						CreatedOnToolsVersion = 26.0;
@@ -393,8 +394,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A254VKDZ7G;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -413,6 +416,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -424,8 +428,10 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = A254VKDZ7G;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;

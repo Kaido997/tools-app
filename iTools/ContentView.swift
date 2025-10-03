@@ -7,18 +7,39 @@
 
 import SwiftUI
 
+
 struct ContentView: View {
+    @AppStorage("color") private var color: AppColors = .Green
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            Tab ("Home", systemImage: "house.fill") {
+                NavigationStack {
+                    HomeView()
+                        .navigationTitle(Text("iTools"))
+                }
+            }
+            Tab ("Tools", systemImage: "wrench.and.screwdriver.fill") {
+                NavigationStack {
+                    ToolsView()
+                        .navigationTitle(Text("Tools"))
+                }
+            }
+            Tab ("Setting", systemImage: "gear") {
+                NavigationStack {
+                    SettingsView()
+                        .navigationTitle(Text("Settings"))
+                }
+            }
+            Tab (role: .search) {
+                SearchToolsView()
+            }
         }
-        .padding()
+        .tint(color.swiftUIColor)
     }
+        
 }
 
 #Preview {
     ContentView()
 }
+
